@@ -1,5 +1,5 @@
 /* Typing Animation */
-const text = "Will you be my Valentine?";
+const text = "Will you marry me?";
 let index = 0;
 const typingEl = document.getElementById("typingText");
 
@@ -22,8 +22,11 @@ yesBtn.addEventListener("click", () => {
 
   if (scale > 1.8) {
     document.querySelector(".container").innerHTML = `
-      <h1>YAYYYY!! 💘🥹</h1>
-      <p>You just made me the happiest person ever ❤️</p>
+      <h1>Yeeahhhh 🎊</h1>
+      <p>How dare you try 
+You have to say yess baby
+ And you say yess 💗💗
+Super soon mann</p>
     `;
   }
 });
