@@ -13,16 +13,58 @@
 </head>
 <body>
 
-  <div class="container">
+
+  
+ <div id="puzzleScreen" class="container">
+  <h1>💗 Unlock The Surprise 💗</h1>
+  <p>Answer the question to unlock</p>
+
+  <input id="puzzleInput" type="text" placeholder="Enter magic word..." />
+
+  <button id="unlockBtn">Unlock 💗</button>
+
+  <p id="puzzleError" style="margin-top:10px;color:#ffd1dc;"></p>
+</div>
+
+<div id="mainContent" style="display:none;">
+  <div class="container" id="proposalBox">
+
     <h1 id="typingText"></h1>
     <p>You didn't even ask...
 So I'm the one asking -a virtual proposal, mannu baby ... Will you marry me ? 💗</p>
+
+ <div class="romantic-image-wrapper">
+    <img src="jiy.jpeg" alt="Love Image" class="romantic-image">
+  </div>
 
     <div class="buttons">
       <button id="yesBtn">Yes 💗</button>
       <button id="noBtn">No 🙃</button>
     </div>
+
+    <div class="love-meter">
+  <div class="love-fill" id="loveFill"></div>
+</div>
+
+<button id="themeToggle" style="margin-top:15px;">
+  🌙 Night Mode
+</button>
+</div>
+ <!--  ADD RESULT BOX HERE -->
+  <div id="resultBox" class="container" style="display:none;">
+    <h1>Yeeahhhh 🎊</h1>
+    <p>
+      How dare you try <br>
+      You have to say yess baby <br>
+      And you say yess 💗💗 <br>
+      Super soon mann
+    </p>
   </div>
+
+  <audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mp3">
+</audio>
+</div>
 
   <!-- JS -->
   <script src="script.js"></script>
